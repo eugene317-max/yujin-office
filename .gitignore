@@ -1,0 +1,12 @@
+assets/office-map-a.png
+assets/icon-raw.png
+assets/office-map.jpg
+assets/icon-1024.png
+shots/
+shoot.py
+test_functional.py
+test_lock.py
+
+# 평문 현황 데이터와 잠금 비밀번호는 절대 올리지 않는다.
+data/status.json
+data/.pin
